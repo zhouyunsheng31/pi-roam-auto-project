@@ -1,0 +1,30 @@
+{
+  "name": "pi-roam-auto-project",
+  "version": "0.1.0",
+  "description": "Names sessions with DeepSeek, files new sessions into projects with Jev, and keeps a Default project.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-roam",
+    "pi-roam-plugin",
+    "sessions",
+    "projects"
+  ],
+  "homepage": "https://github.com/zhouyunsheng31/pi-roam-auto-project#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhouyunsheng31/pi-roam-auto-project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhouyunsheng31/pi-roam-auto-project/issues"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-roam": "^1.11.0"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-roam": "^1.11.0"
+  },
+  "scripts": {
+    "check": "pi-roam plugin check ."
+  }
+}

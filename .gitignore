@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+coverage/
+.env*
+*.log
+*.pem
+*.key
+*.sqlite*
+*.db
+.DS_Store

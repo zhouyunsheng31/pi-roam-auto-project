@@ -1,0 +1,8 @@
+{
+  "$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+  "name": "auto.project",
+  "version": "0.1.0",
+  "title": "Auto Project",
+  "description": "Names sessions with DeepSeek, files new sessions into projects with Jev, and keeps a Default project.",
+  "requires": ["pi.coding", "pi.harness", "pi.transcript", "pi.sessions"]
+}
